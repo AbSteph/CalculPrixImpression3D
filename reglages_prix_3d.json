@@ -1,0 +1,172 @@
+{
+  "PRIX_KWH": 0.2,
+  "TAUX_HORAIRE": 15.0,
+  "TAUX_CONCEPTION": 15.0,
+  "TAUX_ECHEC": 0.05,
+  "FRAIS_FIXES": 0.0,
+  "DENSITE_RESINE": 1.1,
+  "COTISATIONS": 0.125,
+  "COTISATIONS_SERVICES": 0.212,
+  "COMMISSION": 0.1,
+  "MARGE": 0.3,
+  "MARGE_ALERTE": 0.05,
+  "PRIX_MINIMUM": 0.05,
+  "ARRONDI": 0.05,
+  "TAUX_TVA": 0.0,
+  "VALIDITE_JOURS": 30.0,
+  "SEUIL_MICRO_VENTES": 203100.0,
+  "SEUIL_MICRO_SERVICES": 83600.0,
+  "SEUIL_TVA_VENTES": 85000.0,
+  "SEUIL_TVA_VENTES_MAJORE": 93500.0,
+  "SEUIL_TVA_SERVICES": 37500.0,
+  "SEUIL_TVA_SERVICES_MAJORE": 41250.0,
+  "ALERTE_SEUIL": 0.8,
+  "MENTION_TVA": "TVA non applicable, art. 293 B du CGI",
+  "ENTREPRISE": {
+    "nom": "Abello Stéphane - Ab_Steph TECH -",
+    "siret": "",
+    "adresse": "17, lot. les chênes verts 83170 Brignoles",
+    "contact": "06.85.13.64.26 / ab.steph.tech@gmail.com",
+    "prefixe": "DEV",
+    "conditions": "Règlement à la livraison."
+  },
+  "IMPRIMANTES": {
+    "Bambulab A1": {
+      "type": "fdm",
+      "puissance_w": 120.0,
+      "prix_machine": 350.0,
+      "duree_vie_h": 4000.0,
+      "entretien": 100.0,
+      "cout_machine_h": 0.1125
+    },
+    "Anycubic Kobra S1 Combo": {
+      "type": "fdm",
+      "puissance_w": 120.0,
+      "prix_machine": 350.0,
+      "duree_vie_h": 2000.0,
+      "entretien": 200.0,
+      "cout_machine_h": 0.275
+    },
+    "Anycubic Photon Mono X2": {
+      "type": "resine",
+      "puissance_w": 60.0,
+      "prix_machine": 800.0,
+      "duree_vie_h": 4000.0,
+      "entretien": 100.0,
+      "cout_machine_h": 0.225
+    }
+  },
+  "MATIERES": {
+    "PLA": [
+      "fdm",
+      20.0,
+      "catalogue"
+    ],
+    "PLA+": [
+      "fdm",
+      20.0,
+      "catalogue"
+    ],
+    "PETG": [
+      "fdm",
+      22.0,
+      "catalogue"
+    ],
+    "ABS": [
+      "fdm",
+      22.0,
+      "catalogue"
+    ],
+    "ASA": [
+      "fdm",
+      28.0,
+      "catalogue"
+    ],
+    "TPU (flexible)": [
+      "fdm",
+      30.0,
+      "catalogue"
+    ],
+    "Résine standard": [
+      "resine",
+      20.0,
+      "reel"
+    ],
+    "Résine ABS-like": [
+      "resine",
+      23.0,
+      "reel"
+    ],
+    "Résine flexible": [
+      "resine",
+      30.0,
+      "reel"
+    ]
+  },
+  "CONSOMMABLES": [
+    [
+      "Alcool isopropylique (lavage)",
+      "resine",
+      0.1,
+      "plateau"
+    ],
+    [
+      "Gants et papier absorbant",
+      "resine",
+      0.1,
+      "plateau"
+    ],
+    [
+      "Filtres à résine",
+      "resine",
+      0.0,
+      "plateau"
+    ],
+    [
+      "Film du bac (FEP)",
+      "resine",
+      0.02,
+      "heure"
+    ]
+  ],
+  "REMISES": [
+    [
+      1,
+      0.0
+    ],
+    [
+      5,
+      0.05
+    ],
+    [
+      10,
+      0.1
+    ],
+    [
+      25,
+      0.15
+    ],
+    [
+      50,
+      0.2
+    ]
+  ],
+  "REMISES_REEL": [
+    [
+      1,
+      0.0
+    ],
+    [
+      10,
+      0.05
+    ],
+    [
+      30,
+      0.15
+    ],
+    [
+      60,
+      0.2
+    ]
+  ]
+}
