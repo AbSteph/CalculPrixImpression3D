@@ -23,10 +23,10 @@
   "ALERTE_SEUIL": 0.8,
   "MENTION_TVA": "TVA non applicable, art. 293 B du CGI",
   "ENTREPRISE": {
-    "nom": "Abello Stéphane - Ab_Steph TECH -",
+    "nom": "",
     "siret": "",
-    "adresse": "17, lot. les chênes verts 83170 Brignoles",
-    "contact": "06.85.13.64.26 / ab.steph.tech@gmail.com",
+    "adresse": "",
+    "contact": "",
     "prefixe": "DEV",
     "conditions": "Règlement à la livraison."
   },
