@@ -1,17 +1,17 @@
 {
-  "PRIX_KWH": 0.2,
+  "PRIX_KWH": 0.25,
   "TAUX_HORAIRE": 15.0,
-  "TAUX_CONCEPTION": 15.0,
-  "TAUX_ECHEC": 0.05,
-  "FRAIS_FIXES": 0.0,
+  "TAUX_CONCEPTION": 20.0,
+  "TAUX_ECHEC": 0.10,
+  "FRAIS_FIXES": 0.50,
   "DENSITE_RESINE": 1.1,
-  "COTISATIONS": 0.125,
+  "COTISATIONS": 0.123,
   "COTISATIONS_SERVICES": 0.212,
   "COMMISSION": 0.1,
   "MARGE": 0.3,
-  "MARGE_ALERTE": 0.05,
-  "PRIX_MINIMUM": 0.05,
-  "ARRONDI": 0.05,
+  "MARGE_ALERTE": 0.10,
+  "PRIX_MINIMUM": 3.00,
+  "ARRONDI": 0.50,
   "TAUX_TVA": 0.0,
   "VALIDITE_JOURS": 30.0,
   "SEUIL_MICRO_VENTES": 203100.0,
@@ -89,17 +89,17 @@
     ],
     "Résine standard": [
       "resine",
-      20.0,
+      40.0,
       "reel"
     ],
     "Résine ABS-like": [
       "resine",
-      23.0,
+      45.0,
       "reel"
     ],
     "Résine flexible": [
       "resine",
-      30.0,
+      60.0,
       "reel"
     ]
   },
@@ -107,19 +107,19 @@
     [
       "Alcool isopropylique (lavage)",
       "resine",
-      0.1,
+      0.50,
       "plateau"
     ],
     [
       "Gants et papier absorbant",
       "resine",
-      0.1,
+      0.20,
       "plateau"
     ],
     [
       "Filtres à résine",
       "resine",
-      0.0,
+      0.10,
       "plateau"
     ],
     [
@@ -152,21 +152,5 @@
     ]
   ],
   "REMISES_REEL": [
-    [
-      1,
-      0.0
-    ],
-    [
-      10,
-      0.05
-    ],
-    [
-      30,
-      0.15
-    ],
-    [
-      60,
-      0.2
-    ]
   ]
 }
